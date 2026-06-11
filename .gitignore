@@ -1,0 +1,14 @@
+# R
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.Rprofile
+
+# Raw and cached clinical data - may contain sensitive subject data,
+# keep out of version control
+data/sas/*.sas7bdat
+data/sas/*.sas7bcat
+data/xpt/*.xpt
+data/processed/*.rds
+!data/**/.gitkeep
